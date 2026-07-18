@@ -1,0 +1,5 @@
+pytest==7.4.2
+lorem-text==2.1
+pytest-dependency==0.5.1
+pytest-order==1.1.0
+pytest-find-dependencies==0.5.2
